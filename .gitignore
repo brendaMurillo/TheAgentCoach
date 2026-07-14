@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+chroma_course_db/
+chroma_memory_db/
+tool_calls.jsonl
